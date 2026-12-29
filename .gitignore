@@ -73,3 +73,19 @@ AdPieSample/Assets/ExternalDependencyManager/
 AdPieSample/Assets/ExternalDependencyManager.meta
 
 AdPieSample/ProjectSettings/AndroidResolverDependencies.xml
+AdPieSample/ProjectSettings/GvhProjectSettings.xml
+
+# Unity editor and service settings
+AdPieSample/UserSettings/
+AdPieSample/ProjectSettings/UnityConnectSettings.asset
+AdPieSample/ProjectSettings/Packages/com.unity.services.core/Settings.json
+
+# Generated Unity defaults for the sample
+AdPieSample/ProjectSettings/MemorySettings.asset
+AdPieSample/ProjectSettings/PackageManagerSettings.asset
+AdPieSample/ProjectSettings/VersionControlSettings.asset
+
+# Unity IAP default store selection
+AdPieSample/Assets/Resources.meta
+AdPieSample/Assets/Resources/BillingMode.json
+AdPieSample/Assets/Resources/BillingMode.json.meta
